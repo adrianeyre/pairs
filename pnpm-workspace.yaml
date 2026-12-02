@@ -1,0 +1,9 @@
+# Settings for pnpm (there is only the one package, so no `packages:` list).
+
+# typescript-eslint looks for the TypeScript 7 preview it is tested against
+# (7.1 dev builds); the released 7.0 here is what `tsc` runs, and the linter
+# itself uses the TypeScript 6 API (the `typescript` alias in package.json).
+# Drop this once typescript-eslint accepts a released TypeScript 7.
+peerDependencyRules:
+  allowedVersions:
+    "@typescript-eslint/typescript-estree>@typescript/native": "7"
